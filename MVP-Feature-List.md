@@ -16,15 +16,15 @@ Directables, a website to share instructions on how to do something and interact
 * Logged in users can edit and delete their instruction pages.
 * All users can view other users' project instructions.
 
-### 4. Project Step images
-* Logged in users can add images to the steps of their instruction pages.
-* Logged in users can edit or delete the images associated with their steps in their instruction pages.
-* All uses can view other users' images associated with a project instruction page's steps.
-
-### 5. Comments
+### 4. Comments
 * Logged in users can post comments on project instruction pages.
 * Logged in users can edit and delete their own comments.
 * All users can view the comments on a project instruction page.
+
+### 5. Project Step images
+* Logged in users can add images to the steps of their instruction pages.
+* Logged in users can edit or delete the images associated with their steps in their instruction pages.
+* All uses can view other users' images associated with a project instruction page's steps.
 
 ### 6. Questions
 * Logged in users can post questions on project instruction pages.
