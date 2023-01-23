@@ -1,17 +1,17 @@
 ##Welcome to the Capstone wiki!
 
-## [API Documentation](placeholder)
-
-API routes used to interact with the database.
-
-## [Database Schema](placeholder)
+## [Database Schema](https://github.com/kagc/Capstone/wiki/Database-Schema)
 
 Schema of the database.
 
-## [Feature List](placeholder)
+## [MVP Feature List](https://github.com/kagc/Capstone/wiki/MVP-Feature-List)
 
 Details on the app features.
 
-## [Redux Store Shape](placeholder)
+## [User Stories](https://github.com/kagc/Capstone/wiki/User-Stories)
 
-Pseudo code for the Redux store state.
+List of User Stories.
+
+## [Wireframes](https://github.com/kagc/Capstone/wiki/Wireframes)
+
+Wireframes for pages on the app.
