@@ -100,6 +100,35 @@
 
 * As a logged in user, I want to be able to delete an already uploaded image from a step
   * When I'm on the `/editor/:id` page:
-    * I can remove an already uploaded image.
+    * I can click "Delete" to remove an already uploaded image.
       * So that that image doesn't appear on that project instruction page if it no longer works for that step and I do not have another to share.
 
+## Comments on a Project Instruction Page
+
+### Creating a comment on a project instruction page
+
+* As a logged in user, I want to be able to leave a comment on a project instruction page.
+  * When I'm on the `projects/:id` page:
+    * I can leave a comment at the bottom of the page.
+      * So that I can let others know what I think about those instructions.
+
+### Reading comments on a project instruction page
+
+* As a logged in _or_ logged out user, I want to be able to see the comments left for a project instruction page.
+  * When I'm on the `projects/:id` page:
+    * I can see a list of the comments that others have left on that project instruction page.
+      * So that I can read others thoughts on the the instructions.
+
+### Updating comments on a project instruction page
+
+* As a logged in user, I want to be able to update a comment I leave on a project instruction page.
+  * When I'm on the `projects/:id` page:
+    * I can click "Edit" to make permanent changes to the comment I have posted.
+      * So that I can correct any errors I have made to that comment.
+
+#### Deleting comments on a project instruction page
+
+* As a logged in user, I want to be able to delete a comment I have left on a project instruction page.
+  * When I'm on the `projects/:id` page:
+    * I can click "Delete" to permanently delete a comment I have made.
+      * So that I can remove a comment if I no longer want others to see it.
