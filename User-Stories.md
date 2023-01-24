@@ -73,36 +73,6 @@
     * I can click "Unpublish" to permanently delete a project instruction page I have posted.
       * So that when I no longer want to share those instructions with others, I can easily remove it.
 
-## Project Step Images
-
-### Creating Images for each step in my Project Instructions
-
-* As a logged in user, I want to be able to add images to some of my directional steps to help readers better understand how to follow the steps.
-  * When I'm on the `/editor` or `/editor/:id` page:
-    * I can add a url to an image for each step in my project instructions.
-      * So that the images will appear under those steps in that project's instructions page.
-
-### Viewing Images for each step in a project instruction page
-
-* As a logged in _or_ logged out user, I want to be able to see corresponding images for a step in a project's instruction page.
-  * When I'm on the `/projects/:id` page:
-    * I can scroll through each step in the instructions and see pictures associated with the step the image is for.
-      * So that I can get a better idea of what each step should ideally look like.
-
-### Updating Images for each step in a project instruction page
-
-* As a logged in user, I want to be able to change already uploaded images to some of my directional steps
-  * When I'm on the `/editor/:id` page:
-    * I can change an already uploaded image to a different one.
-      * So that if I'd uploaded the wrong image or made a new one with better details, I can have that on the instruction page instead.
-
-### Deleting Images for each step in a project instruction page
-
-* As a logged in user, I want to be able to delete an already uploaded image from a step
-  * When I'm on the `/editor/:id` page:
-    * I can click "Delete" to remove an already uploaded image.
-      * So that that image doesn't appear on that project instruction page if it no longer works for that step and I do not have another to share.
-
 ## Comments on a Project Instruction Page
 
 ### Creating a comment on a project instruction page
@@ -132,3 +102,4 @@
   * When I'm on the `projects/:id` page:
     * I can click "Delete" to permanently delete a comment I have made.
       * So that I can remove a comment if I no longer want others to see it.
+
