@@ -1,4 +1,4 @@
-##Welcome to the Capstone wiki!
+## Welcome to the Directables Wiki!
 
 ## [Database Schema](https://github.com/kagc/Capstone/wiki/Database-Schema)
 
